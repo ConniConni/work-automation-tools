@@ -1,0 +1,28 @@
+{
+  "defaultParent": "",
+  "patterns": [
+    {
+      "name": "パターン1",
+      "subfolders": ["成果物"],
+      "folders": [
+        "030.Research",
+        "040.Design",
+        "050.Coding",
+        "060.UnitTestDesign",
+        "070.UnitTesting",
+        "080.IntegrationTestDesign",
+        "090.IntegrationTesting"
+      ]
+    },
+    {
+      "name": "パターン2",
+      "subfolders": ["成果物"],
+      "folders": [
+        "030.Research",
+        "040.Design",
+        "080.IntegrationTestDesign",
+        "090.IntegrationTesting"
+      ]
+    }
+  ]
+}
