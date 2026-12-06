@@ -16,6 +16,7 @@
 | `make_dirs.py`               | 本体                                           |
 | `config.json`                | パターン定義（ここを編集して構成を変える）     |
 | `tests/`                     | 自動テスト（pytest）                           |
+| `CODE_GUIDE.md`              | コードの構成と読み方の解説（初めて読む人向け） |
 | `../.github/workflows/make-dirs.yml` | GitHub Actions で Windows 上のテストを自動実行 |
 
 `make-dirs.bat`・`make_dirs.py`・`config.json` は同じフォルダに置いてください。
@@ -96,6 +97,8 @@ py make_dirs.py "D:\案件\ABC-001" -p 2 -y
 フォルダ名に `< > : " / \ | ? *` は使えません。末尾が空白やピリオドの名前、`CON` などの予約名もエラーになります。
 
 ## 開発
+
+コードを読む・修正するときは、まず [CODE_GUIDE.md](CODE_GUIDE.md) を読んでください。モジュール構成、読む順番、設計のポイント、練習問題をまとめています。
 
 ```bash
 python -m pip install -r requirements-dev.txt   # pytest を入れる
