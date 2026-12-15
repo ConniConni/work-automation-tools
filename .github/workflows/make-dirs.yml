@@ -2,6 +2,9 @@ name: make-dirs
 
 on:
   push:
+    branches-ignore: # 練習用ブランチは実装途中でテストが失敗するのが前提なので動かさない
+      - "exercise/**"
+      - "practice/**"
     paths:
       - "make-dirs/**"
       - ".github/workflows/make-dirs.yml"
