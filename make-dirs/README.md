@@ -1,5 +1,7 @@
 # make-dirs: フォルダ構成作成ツール（Windows）
 
+> **このブランチは練習用の問題用紙です。** `make_dirs.py` の中身は空なので、このままでは動きません。進め方は [EXERCISE.md](EXERCISE.md) を、完成版は `main` ブランチを見てください。
+
 `config.json` に定義したパターンどおりにフォルダを一括作成します。
 処理は Python（標準ライブラリのみ）で書かれていて、`make-dirs.bat` から起動します。
 
